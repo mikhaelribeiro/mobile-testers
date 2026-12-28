@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "bia",
+    "platform": "web",
+    "profile": "Vendedora, 24 anos, nunca jogou jogo de gerenciar time. Veio por indicação de um amigo e não lê instruções longas.",
+    "goal": "Entender como o jogo funciona (energia, treino, próximo jogo) sem ler o guia inteiro e dizer se voltaria amanhã.",
+    "locale": "pt-BR",
+    "geo": [-23.5505, -46.6333],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "light"}
+  },
+  {
+    "id": "caio",
+    "platform": "web",
+    "profile": "Estudante, 19 anos, joga bola na rua e jogos de celular. Impaciente: pula textos e toca no primeiro botão que parece clicável.",
+    "goal": "Criar a conta e o atleta e chegar à primeira ação de jogo (um treino ou uma missão) o mais rápido possível.",
+    "locale": "pt-BR",
+    "geo": [-22.9068, -43.1729],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "dark"}
+  },
+  {
+    "id": "rafa",
+    "platform": "web",
+    "profile": "Analista, 31 anos, veterano de jogos de manager de futebol, detalhista, usa um iPhone pequeno.",
+    "goal": "Montar o atleta com cuidado, conferir atributos, posição e escalação, e tentar entradas estranhas no cadastro (nome longo, emoji, senha curta).",
+    "locale": "pt-BR",
+    "geo": [-19.9167, -43.9345],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "lu",
+    "platform": "web",
+    "profile": "Professora, 38 anos, com baixa visão: usa contraste aumentado, movimento reduzido e modo escuro.",
+    "goal": "Cadastrar-se e ler as telas principais sem esforço, e conferir se contadores e animações atrapalham a leitura.",
+    "locale": "pt-BR",
+    "geo": [-8.0476, -34.877],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark", "reduce_motion": true, "increase_contrast": true}
   }
 ]
