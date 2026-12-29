@@ -25,18 +25,27 @@ partidas. É um jogo **ao vivo, com jogadores de verdade**. Desta vez o foco é 
 - Se o cadastro pedir confirmação por e-mail, login por rede social ou algo que
   você não consiga fazer, isso é um achado `blocker`: relate e encerre o que der.
 
-## Posição do atleta (importante)
+## Posição e arquétipo do atleta (importante)
 
 Crie o atleta na **posição indicada no `goal` da sua persona** (ALA, PIVÔ,
 GOLEIRO ou FIXO). Se o jogo não tiver exatamente essa posição, escolha a mais
 próxima e **diga qual escolheu e por quê**.
 
-No relatório, anote com cuidado, para o dono comparar as posições:
-- a posição final do atleta;
+Na criação, o jogo também deve oferecer um **arquétipo** (estilo de jogo /
+perfil do atleta), às vezes com arquétipos novos. Se houver essa escolha:
+- **liste todos os arquétipos que aparecem** para a sua posição;
+- **escolha um** — de preferência um dos **mais novos ou menos óbvios**, e um
+  diferente do que as outras personas provavelmente pegariam, para dar variedade;
+- diga qual escolheu e o que o jogo falou que esse arquétipo muda.
+- Teste também a troca de arquétipo: ao alternar entre eles na tela de criação,
+  os atributos e a descrição mudam como deveriam? Algum trava, repete ou some?
+
+No relatório, anote com cuidado, para o dono comparar posições e arquétipos:
+- a posição e o **arquétipo** finais do atleta, e a lista de arquétipos oferecidos;
 - o **OVR inicial**;
 - os **principais atributos e seus valores** logo após a criação (copie os
   números que aparecem), e como o jogo distribui/pesa os atributos para essa
-  posição (o que ele diz ser forte ou fraco).
+  posição e arquétipo (o que ele diz ser forte ou fraco).
 
 ## Entrar no time CANHOTOS FC
 
